@@ -1,0 +1,14 @@
+# Target labels
+ picotoolBuild
+# Source files and their labels
+/home/diego/pico_ws_2502/uros_diff_dc_motor/build/CMakeFiles/picotoolBuild
+/home/diego/pico_ws_2502/uros_diff_dc_motor/build/CMakeFiles/picotoolBuild.rule
+/home/diego/pico_ws_2502/uros_diff_dc_motor/build/CMakeFiles/picotoolBuild-complete.rule
+/home/diego/pico_ws_2502/uros_diff_dc_motor/build/picotool/src/picotoolBuild-stamp/picotoolBuild-build.rule
+/home/diego/pico_ws_2502/uros_diff_dc_motor/build/picotool/src/picotoolBuild-stamp/picotoolBuild-configure.rule
+/home/diego/pico_ws_2502/uros_diff_dc_motor/build/picotool/src/picotoolBuild-stamp/picotoolBuild-download.rule
+/home/diego/pico_ws_2502/uros_diff_dc_motor/build/picotool/src/picotoolBuild-stamp/picotoolBuild-install.rule
+/home/diego/pico_ws_2502/uros_diff_dc_motor/build/picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir.rule
+/home/diego/pico_ws_2502/uros_diff_dc_motor/build/picotool/src/picotoolBuild-stamp/picotoolBuild-patch.rule
+/home/diego/pico_ws_2502/uros_diff_dc_motor/build/picotool/src/picotoolBuild-stamp/picotoolBuild-test.rule
+/home/diego/pico_ws_2502/uros_diff_dc_motor/build/picotool/src/picotoolBuild-stamp/picotoolBuild-update.rule

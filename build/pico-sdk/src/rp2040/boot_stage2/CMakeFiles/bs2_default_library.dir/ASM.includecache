@@ -1,0 +1,10 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/diego/pico_ws_2502/uros_diff_dc_motor/build/pico-sdk/src/rp2040/boot_stage2/bs2_default_padded_checksummed.S
+

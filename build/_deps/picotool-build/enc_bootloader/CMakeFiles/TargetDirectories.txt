@@ -1,0 +1,2 @@
+/home/diego/pico_ws_2502/uros_diff_dc_motor/build/_deps/picotool-build/enc_bootloader/CMakeFiles/edit_cache.dir
+/home/diego/pico_ws_2502/uros_diff_dc_motor/build/_deps/picotool-build/enc_bootloader/CMakeFiles/rebuild_cache.dir

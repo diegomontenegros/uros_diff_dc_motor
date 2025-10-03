@@ -1,0 +1,7 @@
+/home/diego/pico_ws_2502/uros_diff_dc_motor/build/_deps/picotool/picotool
+/home/diego/pico_ws_2502/uros_diff_dc_motor/build/_deps/picotool/picotoolTargets.cmake
+/home/diego/pico_ws_2502/uros_diff_dc_motor/build/_deps/picotool/picotoolTargets-release.cmake
+/home/diego/pico_ws_2502/uros_diff_dc_motor/build/_deps/picotool/picotoolConfig.cmake
+/home/diego/pico_ws_2502/uros_diff_dc_motor/build/_deps/picotool/picotoolConfigVersion.cmake
+/home/diego/pico_ws_2502/uros_diff_dc_motor/build/_deps/picotool/enc_bootloader.elf
+/home/diego/pico_ws_2502/uros_diff_dc_motor/build/_deps/picotool/enc_bootloader_mbedtls.elf
